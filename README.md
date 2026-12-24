@@ -1,4 +1,4 @@
-# WasteDNA --- Industrial Symbiosis & Material Transformation Engine
+# WasteDNA -- Industrial Symbiosis & Material Transformation Engine
 
 **Trace a second life for material.**
 
